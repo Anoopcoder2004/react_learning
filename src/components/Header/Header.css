@@ -1,0 +1,19 @@
+.header {
+  background: #2563eb;
+  color: white;
+  padding: 30px;
+}
+
+.header-content {
+  width: 90%;
+  margin: auto;
+}
+
+.header h1 {
+  font-size: 2rem;
+}
+
+.header p {
+  margin-top: 8px;
+  opacity: 0.9;
+}
